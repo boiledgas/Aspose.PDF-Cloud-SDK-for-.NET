@@ -30,6 +30,7 @@ jobs:
   publish:
     name: Publish Aspose.Pdf-Cloud to NuGet
     runs-on: ubuntu-latest
+    environment: production
 
     steps:
       - name: Setup .NET
